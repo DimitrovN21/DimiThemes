@@ -1,0 +1,6 @@
+{
+  "name": "dimithemes",
+  "description": "Themes for Claude Code on desktop",
+  "owner": { "name": "DimitrovN21" },
+  "plugins": [{ "name": "dimithemes", "source": "./mod", "description": "17 themes for Claude Code on desktop, 12 of them animated ASCII wallpapers" }]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "dimithemes",
+  "version": "0.1.0",
+  "description": "17 themes for the Claude desktop app, 12 of them moving ASCII wallpapers. Pick one with /dimithemes.",
+  "author": { "name": "DimitrovN21" },
+  "homepage": "https://github.com/DimitrovN21/dimithemes",
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}
